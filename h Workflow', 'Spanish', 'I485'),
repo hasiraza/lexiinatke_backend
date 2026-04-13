@@ -1,0 +1,13 @@
+                              Table "public.workflows"
+   Column   |            Type             | Collation | Nullable |      Default      
+------------+-----------------------------+-----------+----------+-------------------
+ id         | uuid                        |           | not null | 
+ name       | text                        |           | not null | 
+ language   | text                        |           | not null | 
+ visa_type  | text                        |           | not null | 
+ created_at | timestamp without time zone |           |          | CURRENT_TIMESTAMP
+Indexes:
+    "workflows_pkey" PRIMARY KEY, btree (id)
+Check constraints:
+    "workflows_language_check" CHECK (language = ANY (ARRAY['English'::text, 'Spanish'::text]))
+

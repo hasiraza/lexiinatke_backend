@@ -1,0 +1,74 @@
+{
+  "legal_name": "form1[0].#subform[0].Pt2Line4a_FamilyName[0]",
+  "first_name": "form1[0].#subform[0].Pt2Line4b_GivenName[0]",
+  "middle_name": "form1[0].#subform[0].Pt2Line4c_MiddleName[0]",
+  "dob": "form1[0].#subform[0].Pt2Line6_DateofBirth[0]",
+  "place_of_birth": "form1[0].#subform[0].Pt2Line7_PlaceofBirth[0]",
+  "country_of_birth": "form1[0].#subform[0].Pt2Line8_CountryofBirth[0]",
+  "marital_status": "form1[0].#subform[0].Pt2Line9_MaritalStatus[0]",
+  "ssn": "form1[0].#subform[0].Pt2Line11_SSN[0]",
+  "alien_number": "form1[0].#subform[0].Pt2Line12_AlienNumber[0]",
+  "uscis_online_number": "form1[0].#subform[0].Pt2Line13_USCISOnlineNumber[0]",
+  "certificate_number": "form1[0].#subform[0].Pt2Line14_CertificateNumber[0]",
+  "arrival_departure": "form1[0].#subform[0].Pt2Line15_ArrivalDeparture[0]",
+  "passport_number": "form1[0].#subform[0].Pt2Line16_PassportNumber[0]",
+  "travel_document": "form1[0].#subform[0].Pt2Line17_TravelDocument[0]",
+  "height_feet": "form1[0].#subform[0].Pt2Line18a_HeightFeet[0]",
+  "height_inches": "form1[0].#subform[0].Pt2Line18b_HeightInches[0]",
+  "weight_pounds": "form1[0].#subform[0].Pt2Line19a_WeightPounds[0]",
+  "weight_ounces": "form1[0].#subform[0].Pt2Line19b_WeightOunces[0]",
+  "hair_color": "form1[0].#subform[0].Pt2Line20_HairColor[0]",
+  "eye_color": "form1[0].#subform[0].Pt2Line21_EyeColor[0]",
+
+  "current_address": "form1[0].#subform[1].Pt2Line10_StreetNumberName[0]",
+  "city": "form1[0].#subform[1].Pt2Line10_CityOrTown[0]",
+  "state": "form1[0].#subform[1].Pt2Line10_StateOrProvince[0]",
+  "zip_code": "form1[0].#subform[1].Pt2Line10_ZIPCode[0]",
+  "country": "form1[0].#subform[1].Pt2Line10_Country[0]",
+
+  "phone_number": "form1[0].#subform[1].Pt2Line15_TelephoneNumber[0]",
+  "email_address": "form1[0].#subform[1].Pt2Line16_EmailAddress[0]",
+
+  "father_family_name": "form1[0].#subform[2].Pt2Line24a_FamilyName[0]", 
+isa_type | created_at "father_given_name": 
+"form1[0].#subform[2].Pt2Line24b_GivenName[0]", 
+----+------+----------+-----------+------------ "father_birth_date": 
+"form1[0].#subform[2].Pt2Line24d_DateofBirth[0]", (0 rows) 
+"father_birth_place": "form1[0].#subform[2].Pt2Line24e_PlaceofBirth[0]",
+  "father_country": "form1[0].#subform[2].Pt2Line24f_CountryofBirth[0]", 
+mydb=# INSERT INTO workflows (id, name, language, visa_type) VALUES 
+('07589682-26bb-42fc-9876-ebb75bd4c7be', 'I485 English Workflow', 
+'English', 'I485'), "mother_family_name": 
+"form1[0].#subform[2].Pt2Line30a_FamilyName[0]", 
+('07589682-26bb-42fc-9876-ebb75bd4c7be', 'I485 Spanish Workflow', 
+'Spanish', 'I485'), "mother_given_name": 
+"form1[0].#subform[2].Pt2Line30b_GivenName[0]", 
+('07589682-26bb-42fc-9876-ebb75bd4c7be', 'I130 English Workflow', 
+'English', 'I130'), "mother_birth_date": 
+"form1[0].#subform[2].Pt2Line30d_DateofBirth[0]", 
+('07589682-26bb-42fc-9876-ebb75bd4c7be', 'I601 English Workflow', 
+'English', 'I601'); "mother_birth_place": 
+"form1[0].#subform[2].Pt2Line30e_PlaceofBirth[0]", ERROR: duplicate key 
+value violates unique constraint "workflows_pkey" "mother_country": 
+"form1[0].#subform[2].Pt2Line30f_CountryofBirth[0]", DETAIL: Key 
+(id)=(07589682-26bb-42fc-9876-ebb75bd4c7be) already exists. mydb=# 
+"beneficiary_family_name": 
+"form1[0].#subform[4].Pt4Line4a_FamilyName[0]",
+  "beneficiary_given_name": "form1[0].#subform[4].Pt4Line4b_GivenName[0]",
+  "beneficiary_dob": "form1[0].#subform[4].Pt4Line6_DateofBirth[0]",
+  "beneficiary_birth_place": "form1[0].#subform[4].Pt4Line7_PlaceofBirth[0]",
+  "beneficiary_birth_country": "form1[0].#subform[4].Pt4Line8_CountryofBirth[0]",
+  "passportNumber": "form1[0].#subform[0].Pt2Line16_PassportNumber[0]",
+  "passportIssuingCountry": "form1[0].#subform[0].Pt2Line8_CountryofBirth[0]",
+  "passportIssueDate": "form1[0].#subform[0].Pt2Line6_DateofBirth[0]",
+  "passportExpiryDate": "form1[0].#subform[0].Pt2Line6_DateofBirth[0]",
+  "father_name": "form1[0].#subform[2].Pt2Line24a_FamilyName[0]",
+  "father_dob": "form1[0].#subform[2].Pt2Line24d_DateofBirth[0]",
+  "father_city": "form1[0].#subform[2].Pt2Line24e_PlaceofBirth[0]",
+  "father_place_of_birth": "form1[0].#subform[2].Pt2Line24e_PlaceofBirth[0]",
+  "mother_name": "form1[0].#subform[2].Pt2Line30a_FamilyName[0]",
+  "mother_dob": "form1[0].#subform[2].Pt2Line30d_DateofBirth[0]",
+  "mother_city": "form1[0].#subform[2].Pt2Line30e_PlaceofBirth[0]",
+  "mother_place_of_birth": "form1[0].#subform[2].Pt2Line30e_PlaceofBirth[0]",
+  "parent_marriage_date": "form1[0].#subform[2].Pt2Line21_DateofMarriage[0]"
+}
