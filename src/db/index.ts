@@ -1,7 +1,14 @@
 import { Pool } from "pg";
 import { database, host, password, user } from "../config/env";
 
-const pool = new Pool({ user, host, database, password, port: 5432 });
+const pool = new Pool({ 
+  user, 
+  host, 
+  database, 
+  password, 
+  port: 5432,
+  ssl: { rejectUnauthorized: false }
+});
 
 pool.connect((err, client, release) => {
   if (err) return console.error("Error acquiring client", err.stack);
